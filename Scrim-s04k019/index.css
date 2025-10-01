@@ -1,0 +1,48 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 100vh;
+    width: 100vw;
+}
+
+#Home, #Guest {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem; 
+    text-align: center;
+}
+
+h1 {
+    background-color: white;
+    border-radius: 50px;
+    width: 250px;  
+}
+#Home {
+    background-color: #FF453A;
+}
+
+#Guest {
+    background-color: #3FA3FF;
+}
+
+#Home h2, #Guest h2{
+    font: 10rem;
+    margin: 0;
+    align-self: center;
+    font-size: 10rem;
+}
+
+button {
+  border-radius: 25px;
+  width: 80px;
+  border: none;
+ 
+ 
+}
